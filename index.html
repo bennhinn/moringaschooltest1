@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f4">
+    <title>DOM Playground</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="DOM Playground home">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>DOM<span class="brand-light">playground</span></span>
+        </a>
+        <div class="topbar-note"><span class="status-dot"></span> A little space to experiment</div>
+      </header>
+
+      <main class="workspace">
+        <aside class="lesson-sidebar" aria-label="Lessons">
+          <div class="sidebar-heading">
+            <p class="eyebrow">YOUR LEARNING PATH</p>
+            <h1>Start with<br>one small step.</h1>
+            <p class="sidebar-intro">No experience needed. Try, notice, and try again.</p>
+          </div>
+          <nav id="lesson-list" class="lesson-list" aria-label="Choose a lesson"></nav>
+          <div class="sidebar-tip">
+            <span class="tip-icon" aria-hidden="true">i</span>
+            <p><strong>First time coding?</strong><br>Start with Lesson 1. You can always use Reset to begin again.</p>
+          </div>
+        </aside>
+
+        <section class="lesson-panel" aria-label="Current lesson">
+          <div class="lesson-meta">
+            <span id="lesson-number" class="lesson-number"></span>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <span id="lesson-topic" class="lesson-topic"></span>
+          </div>
+          <h2 id="lesson-title"></h2>
+          <p id="lesson-description" class="lesson-description"></p>
+
+          <div class="concept-card">
+            <span class="concept-icon" aria-hidden="true">A</span>
+            <div>
+              <p class="eyebrow">THE BIG IDEA</p>
+              <p id="lesson-concept" class="concept-copy"></p>
+            </div>
+          </div>
+
+          <div class="challenge-card">
+            <div class="challenge-icon" aria-hidden="true">1</div>
+            <div>
+              <p class="eyebrow">TRY THIS FIRST</p>
+              <p id="lesson-challenge" class="challenge-copy"></p>
+              <p id="lesson-next-step" class="next-step"></p>
+            </div>
+          </div>
+
+          <div class="editor-heading">
+            <div>
+              <p class="eyebrow">YOUR CODE</p>
+              <p class="editor-subtitle">HTML = page · CSS = looks · JavaScript = actions</p>
+            </div>
+            <button id="reset-button" class="reset-button" type="button" title="Restore this lesson's starter code">
+              <span aria-hidden="true">↺</span> Reset
+            </button>
+          </div>
+
+          <div class="editor-card">
+            <div class="editor-tabs" role="tablist" aria-label="Code files">
+              <button class="editor-tab is-active" id="tab-html" type="button" role="tab" aria-selected="true" aria-controls="editor-html" data-tab="html">
+                <span class="file-dot html-dot"></span> index.html
+              </button>
+              <button class="editor-tab" id="tab-css" type="button" role="tab" aria-selected="false" aria-controls="editor-css" data-tab="css" tabindex="-1">
+                <span class="file-dot css-dot"></span> styles.css
+              </button>
+              <button class="editor-tab" id="tab-js" type="button" role="tab" aria-selected="false" aria-controls="editor-js" data-tab="js" tabindex="-1">
+                <span class="file-dot js-dot"></span> script.js
+              </button>
+            </div>
+            <div class="editor-body">
+              <label class="sr-only" for="editor-html">HTML code</label>
+              <textarea id="editor-html" class="code-editor is-visible" role="tabpanel" aria-labelledby="tab-html" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+              <label class="sr-only" for="editor-css">CSS code</label>
+              <textarea id="editor-css" class="code-editor" role="tabpanel" aria-labelledby="tab-css" spellcheck="false" autocapitalize="off" autocomplete="off" hidden></textarea>
+              <label class="sr-only" for="editor-js">JavaScript code</label>
+              <textarea id="editor-js" class="code-editor" role="tabpanel" aria-labelledby="tab-js" spellcheck="false" autocapitalize="off" autocomplete="off" hidden></textarea>
+            </div>
+            <div class="editor-footer">
+              <span><span class="keyboard-hint">TAB</span> to indent</span>
+              <span id="active-language">HTML</span>
+            </div>
+          </div>
+          <div class="lesson-hint">
+            <span class="hint-sparkle" aria-hidden="true">✦</span>
+            <p><strong>Need a hint?</strong> <span id="lesson-hint"></span></p>
+          </div>
+        </section>
+
+        <section class="preview-panel" aria-label="Live preview">
+          <div class="preview-heading">
+            <div>
+              <p class="eyebrow">YOUR PLAYGROUND</p>
+              <h2>Live preview</h2>
+            </div>
+            <button id="run-button" class="run-button" type="button">
+              <span aria-hidden="true">▶</span> Run code
+            </button>
+          </div>
+          <div class="preview-window">
+            <div class="preview-chrome">
+              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="preview-url">your-playground.page</span>
+              <span class="preview-refresh" aria-hidden="true">↻</span>
+            </div>
+            <iframe id="preview-frame" title="Your code preview" sandbox="allow-scripts allow-forms"></iframe>
+          </div>
+          <p id="run-status" class="run-status" aria-live="polite">Ready when you are. Edit the code and run it.</p>
+          <div class="preview-note">
+            <span class="preview-note-icon" aria-hidden="true">⌘</span>
+            <p><strong>Make a change, then press Run code.</strong> Your result appears here. It’s okay to experiment—Reset restores the original example.</p>
+          </div>
+        </section>
+      </main>
+      <footer class="footer"><span>Built for curious minds.</span><span>One click at a time <span aria-hidden="true">↗</span></span></footer>
+    </div>
+  </body>
+</html>
