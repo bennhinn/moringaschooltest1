@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Bennhinn Mwangi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Bennhinn Mwangi</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home">
+            <div class="hero">
+                <article class="hero-text">
+                    <h2 class="sr-only">Hi, I'm Bennhinn Mwangi</h2>
+                    <div class="terminal" id="terminal" aria-label="Interactive terminal. Type help for commands.">
+                        <div class="term-bar" aria-hidden="true">
+                            <span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span>
+                            <span class="term-title">guest@portfolio: ~</span>
+                        </div>
+                        <div class="term-body" id="term-body">
+                            <!-- Fallback shown without JavaScript; terminal.js replays it with typing -->
+                            <div class="t-line"><span class="t-prompt">guest@portfolio:~$</span> whoami</div>
+                            <div class="t-name">Bennhinn Mwangi</div>
+                            <div class="t-out">Developer building practical, scalable systems.</div>
+                        </div>
+                        <div class="term-input" id="term-input" hidden>
+                            <label for="term-field" class="t-prompt">guest@portfolio:~$</label>
+                            <input id="term-field" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Terminal command">
+                        </div>
+                    </div>
+                    <p class="lead">A developer and <em>DevOps enthusiast</em> building practical, scalable systems</em> and exploring modern tech stacks. This portfolio shares what I'm working on and the areas I'm learning about.</p>
+                    <div class="cta">
+                        <a class="btn btn-primary" href="contact.html">Get in touch</a>
+                        <a class="btn btn-ghost" href="about.html">More about me</a>
+                    </div>
+                </article>
+                <figure class="hero-photo">
+                    <div class="photo-wrap">
+                        <img src="images/bennhinn-mwangi.jpeg" alt="Portrait of Bennhinn Mwangi">
+                        <span class="chip chip-a">ERP systems</span>
+                        <span class="chip chip-b">DevOps</span>
+                        <span class="chip chip-c">UI/UX</span>
+                    </div>
+                    <figcaption>A personal photograph of Bennhinn Mwangi.</figcaption>
+                </figure>
+            </div>
+
+            <h3 class="section-title">The DevOps loop</h3>
+            <p class="section-sub">Continuous integration and delivery, the way I think about shipping software.</p>
+            <div class="pipeline-card">
+                <ol class="pipeline">
+                <li style="--i:0">
+                    <span class="node"><svg class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6a9 9 0 0 0-9 9V3" /><circle cx="18" cy="6" r="3" /><circle cx="6" cy="18" r="3" /></svg><span class="check" aria-hidden="true"></span></span>
+                    <strong>Plan</strong>
+                    <span>Scope the work and track it</span>
+                </li>
+                <li style="--i:1">
+                    <span class="node"><svg class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4" /><path d="m6 8-4 4 4 4" /><path d="m14.5 4-5 16" /></svg><span class="check" aria-hidden="true"></span></span>
+                    <strong>Code</strong>
+                    <span>Version-controlled with Git</span>
+                </li>
+                <li style="--i:2">
+                    <span class="node"><svg class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /><path d="M12 22V12" /><polyline points="3.29 7 12 12 20.71 7" /><path d="m7.5 4.27 9 5.15" /></svg><span class="check" aria-hidden="true"></span></span>
+                    <strong>Build</strong>
+                    <span>Reproducible builds and packaging</span>
+                </li>
+                <li style="--i:3">
+                    <span class="node"><svg class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg><span class="check" aria-hidden="true"></span></span>
+                    <strong>Test</strong>
+                    <span>Automated checks on every change</span>
+                </li>
+                <li style="--i:4">
+                    <span class="node"><svg class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg><span class="check" aria-hidden="true"></span></span>
+                    <strong>Deploy</strong>
+                    <span>Automated, repeatable releases</span>
+                </li>
+                <li style="--i:5">
+                    <span class="node"><svg class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></svg><span class="check" aria-hidden="true"></span></span>
+                    <strong>Monitor</strong>
+                    <span>Observe, alert and learn</span>
+                </li>
+                </ol>
+                <p class="loop-back"><svg class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg> Monitoring feeds straight back into planning. Every release teaches the next one.</p>
+            </div>
+
+            <h3 class="section-title">What I'm into</h3>
+            <ul class="tiles">
+                <li><span class="icon"><svg class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1" /><rect x="2" y="16" width="6" height="6" rx="1" /><rect x="9" y="2" width="6" height="6" rx="1" /><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" /><path d="M12 12V8" /></svg></span><strong>Networking</strong><span>Connecting systems reliably</span></li>
+                <li><span class="icon"><svg class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.852 14.772-.383.923" /><path d="M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923" /><path d="m13.148 9.228.383-.923" /><path d="m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544" /><path d="m14.772 10.852.923-.383" /><path d="m14.772 13.148.923.383" /><path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5" /><path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5" /><path d="M6 18h.01" /><path d="M6 6h.01" /><path d="m9.228 10.852-.923-.383" /><path d="m9.228 13.148-.923.383" /></svg></span><strong>DevOps</strong><span>Shipping and running software</span></li>
+                <li><span class="icon"><svg class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg></span><strong>Cybersecurity</strong><span>Building with safety in mind</span></li>
+                <li><span class="icon"><svg class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span><strong><abbr title="user interface and user experience">UI/UX</abbr></strong><span>Sharpening my frontend skills</span></li>
+            </ul>
+
+            <div class="duo">
+                <aside class="project">
+                    <span class="badge badge-now">Currently building</span>
+                    <h3>Current project</h3>
+                    <p>I'm working on an <abbr title="Enterprise Resource Planning">ERP</abbr> system for Gertrudes Children's Hospital to help streamline workflows across departments.</p>
+                </aside>
+                <blockquote>
+                    <p>“Building practical, scalable systems and exploring modern tech stacks.”</p>
+                    <footer>— Bennhinn Mwangi</footer>
+                </blockquote>
+            </div>
+
+            <address class="contact-cta">
+                <strong>Have a project in mind?</strong>
+                <span>For project inquiries, <a href="contact.html">contact me</a>.</span>
+            </address>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <time datetime="2026">2026</time> Bennhinn Mwangi. All rights reserved.</p>
+    </footer>
+    <script src="terminal.js"></script>
+</body>
+</html>
